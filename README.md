@@ -2,7 +2,6 @@
 
 A Java Swing survival game with tile-based movement, enemies, collectible food and weapons, inventory management, combat, save/load support, and a scrolling camera.
 
-> Note: the original `map.txt` and image assets were lost. This restored version contains a newly created replacement map and replacement graphics so the project can run again. The Java gameplay source is based on the original project, with a small path fix in `InventoryPanel.java` so assets load from the project folder.
 
 ## Features
 - Tile-based city map with camera scrolling
